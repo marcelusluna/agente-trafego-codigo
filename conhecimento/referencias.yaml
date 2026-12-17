@@ -1,0 +1,46 @@
+# Números de referência do motor de decisão (ARQUITETURA.md, seções 8.9, 8.10 e 10.3).
+# Validado ao carregar (agente_trafego.conhecimento): campo faltando, sobrando ou fora da
+# faixa impede a API de subir. Mudar um número aqui é mudar o comportamento do motor:
+# só com revisão humana, registrando o motivo no commit.
+versao: 1
+
+rastreamento:
+  # Nota de qualidade de correspondência (EMQ, 0 a 10) abaixo da qual o motor aponta.
+  # REFERÊNCIA INTERNA: a Meta não define faixa "boa"; 6 é a referência de mercado.
+  qualidade_minima: 6.0
+  # Eventos dos últimos 3 dias abaixo de 50% da média de 28 dias = queda brusca...
+  queda_brusca: 0.5
+  # ...desde que os cliques não tenham caído junto (abaixo de 70% da média).
+  queda_equivalente: 0.7
+  # Diferença entre conversões da Meta e vendas informadas acima de 30% = divergência.
+  divergencia_vendas: 0.3
+  # Mais de 30% de leads suspeitos num formulário = alerta.
+  taxa_lead_suspeito: 0.3
+
+estrutura:
+  # Meta: o conjunto sai do aprendizado com cerca de 50 resultados na semana seguinte
+  # à última edição significativa ("about", não é gatilho rígido).
+  conversoes_semana_aprendizado: 50
+  # A partir de 4 conjuntos ativos sem verba para aprender, sugerir consolidar.
+  conjuntos_para_fragmentar: 4
+  # Segmentações 80% parecidas = provável sobreposição (estimativa, a Meta não informa).
+  similaridade_sobreposicao: 0.8
+  # Faixa de anúncios ativos por conjunto. REFERÊNCIA INTERNA: a Meta não tem número
+  # oficial; recomenda menos anúncios com criativos diversos.
+  anuncios_min: 2
+  anuncios_max: 6
+  # Verba diária mínima por anúncio, em CPAs-alvo.
+  verba_dia_por_anuncio_em_cpas: 0.5
+  # Mesmo tipo de edição significativa repetida no período em conjunto em aprendizado.
+  alteracoes_repetidas: 2
+
+fontes:
+  conversoes_semana_aprendizado:
+    - https://www.facebook.com/business/help/112167992830700
+    - https://www.facebook.com/business/help/269269737396981
+  anuncios_max:
+    - https://www.facebook.com/business/help/2720085414702598
+  qualidade_minima:
+    - https://www.facebook.com/business/help/765081237991954
+  similaridade_sobreposicao:
+    - https://www.facebook.com/business/help/537699989762051

@@ -1,0 +1,1473 @@
+{
+ "conta": "978143509468737",
+ "inicio": "2026-12-06",
+ "fim": "2026-12-08",
+ "respostas": [
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737",
+   "params": {
+    "fields": "currency"
+   },
+   "status": 200,
+   "corpo": {
+    "currency": "BRL",
+    "id": "act_978143509468737"
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737/ads",
+   "params": {
+    "fields": "id,name,adset_id,campaign_id,status,effective_status,creative{id,object_type,title,body,call_to_action_type,link_url,image_url,image_hash,thumbnail_url,video_id,object_story_spec,asset_feed_spec}",
+    "limit": "100",
+    "filtering": "[{\"field\": \"effective_status\", \"operator\": \"NOT_IN\", \"value\": [\"DELETED\"]}]"
+   },
+   "status": 200,
+   "corpo": {
+    "data": [
+     {
+      "id": "991873251943196",
+      "name": "name 1",
+      "adset_id": "910234727477272",
+      "campaign_id": "995689002808894",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "creative": {
+       "id": "919602758544690",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 6",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "983508124319099"
+      }
+     },
+     {
+      "id": "963999533869468",
+      "name": "name 2",
+      "adset_id": "918713688231762",
+      "campaign_id": "929873821676894",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "creative": {
+       "id": "974147820810298",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 5",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "911551336082424"
+      }
+     },
+     {
+      "id": "911963871428182",
+      "name": "name 3",
+      "adset_id": "980383722541595",
+      "campaign_id": "952352272388879",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "creative": {
+       "id": "910791015652640",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 5",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "926895046666973"
+      }
+     },
+     {
+      "id": "910068582484251",
+      "name": "name 4",
+      "adset_id": "990339903344803",
+      "campaign_id": "928029321688940",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "creative": {
+       "id": "969063771128706",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 0",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "911490295357939"
+      }
+     },
+     {
+      "id": "991843117216790",
+      "name": "name 5",
+      "adset_id": "918137710575494",
+      "campaign_id": "943481574834358",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "creative": {
+       "id": "943528683622028",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 4",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "944596985326370"
+      }
+     },
+     {
+      "id": "916221340970962",
+      "name": "name 6",
+      "adset_id": "997031231987709",
+      "campaign_id": "990607463935383",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "creative": {
+       "id": "915063859687204",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 1",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "985081674144329"
+      }
+     },
+     {
+      "id": "955367507075743",
+      "name": "name 7",
+      "adset_id": "930535212355399",
+      "campaign_id": "960366616612409",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "creative": {
+       "id": "974244703105523",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 2",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "996181294169290"
+      }
+     },
+     {
+      "id": "910554701847075",
+      "name": "name 8",
+      "adset_id": "973310280689773",
+      "campaign_id": "910743370856832",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "creative": {
+       "id": "978581936041349",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 5",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "979216391550555"
+      }
+     },
+     {
+      "id": "953560419195081",
+      "name": "name 9",
+      "adset_id": "932026808314285",
+      "campaign_id": "917157145447211",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "creative": {
+       "id": "960017011160233",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 5",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "961686594467366"
+      }
+     },
+     {
+      "id": "957293660989845",
+      "name": "name 10",
+      "adset_id": "980489735983785",
+      "campaign_id": "962393819786365",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "creative": {
+       "id": "941878082684516",
+       "object_type": "VIDEO",
+       "body": "Texto de exemplo 1",
+       "call_to_action_type": "VIEW_INSTAGRAM_PROFILE",
+       "thumbnail_url": "https://exemplo.com/pagina",
+       "video_id": "931876000130296"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737/campaigns",
+   "params": {
+    "fields": "id,name,status,effective_status,objective,daily_budget,lifetime_budget,bid_strategy,buying_type,special_ad_categories,start_time,stop_time",
+    "limit": "200",
+    "filtering": "[{\"field\": \"effective_status\", \"operator\": \"NOT_IN\", \"value\": [\"DELETED\"]}]"
+   },
+   "status": 200,
+   "corpo": {
+    "data": [
+     {
+      "id": "995689002808894",
+      "name": "name 11",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "1600",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-12-08T20:27:57-0300",
+      "stop_time": "2026-12-31T20:27:57-0300"
+     },
+     {
+      "id": "990075550220601",
+      "name": "name 12",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "600",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "1969-12-31T20:59:59-0300"
+     },
+     {
+      "id": "928029321688940",
+      "name": "name 13",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_TRAFFIC",
+      "daily_budget": "1500",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-12-03T13:32:19-0300",
+      "stop_time": "2026-12-31T00:00:00-0300"
+     },
+     {
+      "id": "952352272388879",
+      "name": "name 13",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "objective": "OUTCOME_TRAFFIC",
+      "daily_budget": "1500",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-12-03T13:30:09-0300",
+      "stop_time": "2026-12-31T00:00:00-0300"
+     },
+     {
+      "id": "927550492938342",
+      "name": "name 12",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "600",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-12-03T11:22:31-0300",
+      "stop_time": "2026-12-03T13:30:35-0300"
+     },
+     {
+      "id": "969864604228812",
+      "name": "name 12",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "600",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-12-03T11:21:32-0300",
+      "stop_time": "2026-12-03T13:30:35-0300"
+     },
+     {
+      "id": "917157145447211",
+      "name": "name 11",
+      "status": "PAUSED",
+      "effective_status": "PAUSED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "1000",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-11-25T08:28:06-0300",
+      "stop_time": "2027-01-01T08:28:06-0300"
+     },
+     {
+      "id": "948397466385342",
+      "name": "name 12",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "1000",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "1969-12-31T20:59:59-0300"
+     },
+     {
+      "id": "948424610260622",
+      "name": "name 12",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "1000",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "2026-11-24T19:18:12-0300",
+      "stop_time": "2026-11-25T13:35:35-0300"
+     },
+     {
+      "id": "935901377005399",
+      "name": "name 11",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "objective": "LINK_CLICKS",
+      "daily_budget": "1000",
+      "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+      "buying_type": "AUCTION",
+      "special_ad_categories": [],
+      "start_time": "1969-12-31T20:59:59-0300"
+     }
+    ]
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737/adsets",
+   "params": {
+    "fields": "id,name,campaign_id,status,effective_status,daily_budget,lifetime_budget,optimization_goal,billing_event,bid_strategy,bid_amount,attribution_spec,promoted_object,destination_type,targeting,learning_stage_info,start_time,end_time",
+    "limit": "200",
+    "filtering": "[{\"field\": \"effective_status\", \"operator\": \"NOT_IN\", \"value\": [\"DELETED\"]}]"
+   },
+   "status": 200,
+   "corpo": {
+    "data": [
+     {
+      "id": "910234727477272",
+      "name": "name 14",
+      "campaign_id": "995689002808894",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 30,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-12-08T20:27:57-0300",
+      "end_time": "2026-12-31T20:27:57-0300"
+     },
+     {
+      "id": "990339903344803",
+      "name": "name 15",
+      "campaign_id": "928029321688940",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "optimization_goal": "PROFILE_VISIT",
+      "billing_event": "IMPRESSIONS",
+      "attribution_spec": [
+       {
+        "event_type": "CLICK_THROUGH",
+        "window_days": 1
+       }
+      ],
+      "promoted_object": {
+       "page_id": "966291367414774",
+       "instagram_actor_id": "916391355078056",
+       "smart_pse_enabled": false
+      },
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "facebook",
+        "instagram"
+       ],
+       "facebook_positions": [
+        "feed",
+        "story",
+        "facebook_reels"
+       ],
+       "instagram_positions": [
+        "stream",
+        "story",
+        "reels"
+       ],
+       "device_platforms": [
+        "mobile"
+       ]
+      },
+      "start_time": "2026-12-03T13:32:19-0300",
+      "end_time": "2026-12-31T00:00:00-0300"
+     },
+     {
+      "id": "980383722541595",
+      "name": "name 15",
+      "campaign_id": "952352272388879",
+      "status": "ACTIVE",
+      "effective_status": "ACTIVE",
+      "optimization_goal": "PROFILE_VISIT",
+      "billing_event": "IMPRESSIONS",
+      "attribution_spec": [
+       {
+        "event_type": "CLICK_THROUGH",
+        "window_days": 1
+       }
+      ],
+      "promoted_object": {
+       "page_id": "966291367414774",
+       "instagram_actor_id": "916391355078056",
+       "smart_pse_enabled": false
+      },
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "facebook",
+        "instagram"
+       ],
+       "facebook_positions": [
+        "feed",
+        "story",
+        "facebook_reels"
+       ],
+       "instagram_positions": [
+        "stream",
+        "story",
+        "reels"
+       ],
+       "device_platforms": [
+        "mobile"
+       ]
+      },
+      "start_time": "2026-12-03T13:30:09-0300",
+      "end_time": "2026-12-31T00:00:00-0300"
+     },
+     {
+      "id": "941496795054570",
+      "name": "name 14",
+      "campaign_id": "927550492938342",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 30,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-12-03T11:22:31-0300",
+      "end_time": "2027-01-31T11:22:31-0300"
+     },
+     {
+      "id": "931799797511879",
+      "name": "name 14",
+      "campaign_id": "969864604228812",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 30,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-12-03T11:21:32-0300",
+      "end_time": "2027-01-31T11:21:32-0300"
+     },
+     {
+      "id": "932026808314285",
+      "name": "name 16",
+      "campaign_id": "917157145447211",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-11-25T08:28:06-0300",
+      "end_time": "2027-01-01T08:28:06-0300"
+     },
+     {
+      "id": "947309190210847",
+      "name": "name 12",
+      "campaign_id": "948424610260622",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 50,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-11-24T19:18:12-0300",
+      "end_time": "2026-12-31T19:18:12-0300"
+     },
+     {
+      "id": "920110652246135",
+      "name": "name 17",
+      "campaign_id": "929330760450751",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 50,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-11-24T17:57:22-0300",
+      "end_time": "2026-12-31T17:57:22-0300"
+     },
+     {
+      "id": "973310280689773",
+      "name": "name 17",
+      "campaign_id": "910743370856832",
+      "status": "ACTIVE",
+      "effective_status": "CAMPAIGN_PAUSED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 55,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-11-24T17:54:36-0300",
+      "end_time": "2026-12-31T17:54:36-0300"
+     },
+     {
+      "id": "940118830819997",
+      "name": "name 12",
+      "campaign_id": "979389724099941",
+      "status": "ARCHIVED",
+      "effective_status": "ARCHIVED",
+      "optimization_goal": "VISIT_INSTAGRAM_PROFILE",
+      "billing_event": "IMPRESSIONS",
+      "destination_type": "INSTAGRAM_PROFILE",
+      "targeting": {
+       "age_max": 50,
+       "age_min": 25,
+       "genders": [
+        2
+       ],
+       "geo_locations": {
+        "location_types": [
+         "home",
+         "recent"
+        ]
+       },
+       "targeting_automation": {
+        "advantage_audience": 0,
+        "individual_setting": {
+         "geo": 0
+        }
+       },
+       "publisher_platforms": [
+        "instagram"
+       ],
+       "device_platforms": [
+        "mobile",
+        "desktop"
+       ]
+      },
+      "start_time": "2026-11-17T03:32:38-0300",
+      "end_time": "2026-12-11T03:32:38-0300"
+     }
+    ]
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737/insights",
+   "params": {
+    "level": "ad",
+    "time_increment": "1",
+    "time_range": "{\"since\":\"2026-12-06\",\"until\":\"2026-12-08\"}",
+    "fields": "ad_id,ad_name,adset_id,adset_name,campaign_id,campaign_name,date_start,spend,impressions,reach,clicks,inline_link_clicks,actions,action_values",
+    "limit": "500"
+   },
+   "status": 200,
+   "corpo": {
+    "data": [
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "46"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "3"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "326"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "3"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "326"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "3"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "3"
+       },
+       {
+        "action_type": "video_view",
+        "value": "277"
+       }
+      ],
+      "date_start": "2026-12-06",
+      "date_stop": "2026-12-06",
+      "clicks": "44",
+      "impressions": "1413",
+      "inline_link_clicks": "46",
+      "reach": "1247",
+      "spend": "23.01",
+      "ad_id": "955367507075743",
+      "ad_name": "name 7",
+      "adset_id": "930535212355399",
+      "adset_name": "adset 18",
+      "campaign_id": "960366616612409",
+      "campaign_name": "name 11"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "29"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "1"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "244"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "1"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "244"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "1"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "1"
+       },
+       {
+        "action_type": "video_view",
+        "value": "214"
+       }
+      ],
+      "date_start": "2026-12-06",
+      "date_stop": "2026-12-06",
+      "clicks": "29",
+      "impressions": "1491",
+      "inline_link_clicks": "29",
+      "reach": "1376",
+      "spend": "17.92",
+      "ad_id": "916221340970962",
+      "ad_name": "name 6",
+      "adset_id": "997031231987709",
+      "adset_name": "adset 19",
+      "campaign_id": "990607463935383",
+      "campaign_name": "name 11"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "12"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "7"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "114"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "10"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "114"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "10"
+       },
+       {
+        "action_type": "post",
+        "value": "2"
+       },
+       {
+        "action_type": "onsite_conversion.post_save",
+        "value": "1"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_save",
+        "value": "1"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "7"
+       },
+       {
+        "action_type": "video_view",
+        "value": "92"
+       }
+      ],
+      "date_start": "2026-12-06",
+      "date_stop": "2026-12-06",
+      "clicks": "15",
+      "impressions": "482",
+      "inline_link_clicks": "12",
+      "reach": "435",
+      "spend": "16.78",
+      "ad_id": "963999533869468",
+      "ad_name": "name 2",
+      "adset_id": "918713688231762",
+      "adset_name": "name 15",
+      "campaign_id": "929873821676894",
+      "campaign_name": "name 13"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "19"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "4"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "138"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "4"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "138"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "4"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "4"
+       },
+       {
+        "action_type": "video_view",
+        "value": "115"
+       }
+      ],
+      "date_start": "2026-12-06",
+      "date_stop": "2026-12-06",
+      "clicks": "24",
+      "impressions": "595",
+      "inline_link_clicks": "19",
+      "reach": "571",
+      "spend": "14.66",
+      "ad_id": "911963871428182",
+      "ad_name": "name 3",
+      "adset_id": "980383722541595",
+      "adset_name": "name 15",
+      "campaign_id": "952352272388879",
+      "campaign_name": "name 13"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "16"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "3"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "170"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "4"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "170"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "4"
+       },
+       {
+        "action_type": "post",
+        "value": "1"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "3"
+       },
+       {
+        "action_type": "video_view",
+        "value": "150"
+       }
+      ],
+      "date_start": "2026-12-06",
+      "date_stop": "2026-12-06",
+      "clicks": "18",
+      "impressions": "1031",
+      "inline_link_clicks": "16",
+      "reach": "955",
+      "spend": "12.91",
+      "ad_id": "910068582484251",
+      "ad_name": "name 4",
+      "adset_id": "990339903344803",
+      "adset_name": "name 15",
+      "campaign_id": "928029321688940",
+      "campaign_name": "name 13"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "34"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "2"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "228"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "2"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "228"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "2"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "2"
+       },
+       {
+        "action_type": "video_view",
+        "value": "192"
+       }
+      ],
+      "date_start": "2026-12-07",
+      "date_stop": "2026-12-07",
+      "clicks": "33",
+      "impressions": "800",
+      "inline_link_clicks": "34",
+      "reach": "716",
+      "spend": "15.17",
+      "ad_id": "955367507075743",
+      "ad_name": "name 7",
+      "adset_id": "930535212355399",
+      "adset_name": "adset 18",
+      "campaign_id": "960366616612409",
+      "campaign_name": "name 11"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "27"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "171"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "171"
+       },
+       {
+        "action_type": "video_view",
+        "value": "144"
+       }
+      ],
+      "date_start": "2026-12-07",
+      "date_stop": "2026-12-07",
+      "clicks": "27",
+      "impressions": "933",
+      "inline_link_clicks": "27",
+      "reach": "844",
+      "spend": "12.28",
+      "ad_id": "916221340970962",
+      "ad_name": "name 6",
+      "adset_id": "997031231987709",
+      "adset_name": "adset 19",
+      "campaign_id": "990607463935383",
+      "campaign_name": "name 11"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "15"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "6"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "92"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "6"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "92"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "6"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "6"
+       },
+       {
+        "action_type": "video_view",
+        "value": "71"
+       }
+      ],
+      "date_start": "2026-12-07",
+      "date_stop": "2026-12-07",
+      "clicks": "17",
+      "impressions": "367",
+      "inline_link_clicks": "15",
+      "reach": "341",
+      "spend": "10.06",
+      "ad_id": "963999533869468",
+      "ad_name": "name 2",
+      "adset_id": "918713688231762",
+      "adset_name": "name 15",
+      "campaign_id": "929873821676894",
+      "campaign_name": "name 13"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "7"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "3"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "72"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "3"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "72"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "3"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "3"
+       },
+       {
+        "action_type": "video_view",
+        "value": "62"
+       }
+      ],
+      "date_start": "2026-12-07",
+      "date_stop": "2026-12-07",
+      "clicks": "8",
+      "impressions": "283",
+      "inline_link_clicks": "7",
+      "reach": "270",
+      "spend": "9.02",
+      "ad_id": "911963871428182",
+      "ad_name": "name 3",
+      "adset_id": "980383722541595",
+      "adset_name": "name 15",
+      "campaign_id": "952352272388879",
+      "campaign_name": "name 13"
+     },
+     {
+      "actions": [
+       {
+        "action_type": "link_click",
+        "value": "16"
+       },
+       {
+        "action_type": "post_reaction",
+        "value": "3"
+       },
+       {
+        "action_type": "landing_page_view",
+        "value": "1"
+       },
+       {
+        "action_type": "omni_landing_page_view",
+        "value": "1"
+       },
+       {
+        "action_type": "onsite_conversion.post_unlike",
+        "value": "1"
+       },
+       {
+        "action_type": "post_engagement",
+        "value": "137"
+       },
+       {
+        "action_type": "post_interaction_gross",
+        "value": "3"
+       },
+       {
+        "action_type": "page_engagement",
+        "value": "137"
+       },
+       {
+        "action_type": "post_interaction_net",
+        "value": "2"
+       },
+       {
+        "action_type": "onsite_conversion.post_net_like",
+        "value": "2"
+       },
+       {
+        "action_type": "video_view",
+        "value": "118"
+       }
+      ],
+      "date_start": "2026-12-07",
+      "date_stop": "2026-12-07",
+      "clicks": "20",
+      "impressions": "964",
+      "inline_link_clicks": "16",
+      "reach": "872",
+      "spend": "10.02",
+      "ad_id": "910068582484251",
+      "ad_name": "name 4",
+      "adset_id": "990339903344803",
+      "adset_name": "name 15",
+      "campaign_id": "928029321688940",
+      "campaign_name": "name 13"
+     }
+    ]
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737/adspixels",
+   "params": {
+    "fields": "id,name",
+    "limit": "50"
+   },
+   "status": 200,
+   "corpo": {
+    "data": [
+     {
+      "id": "988441905086618",
+      "name": "name 20"
+     }
+    ]
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "988441905086618/stats",
+   "params": {
+    "aggregation": "event",
+    "start_time": "930765518963993",
+    "end_time": "966191446144594"
+   },
+   "status": 200,
+   "corpo": {
+    "data": []
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "988441905086618/stats",
+   "params": {
+    "aggregation": "event_source",
+    "start_time": "930765518963993",
+    "end_time": "966191446144594"
+   },
+   "status": 200,
+   "corpo": {
+    "data": []
+   }
+  },
+  {
+   "metodo": "GET",
+   "caminho": "act_978143509468737/activities",
+   "params": {
+    "fields": "event_time,event_type,translated_event_type,actor_id,actor_name,application_id,application_name,object_id,object_name,object_type,extra_data",
+    "since": "930765518963993",
+    "until": "910796440104448",
+    "limit": "200"
+   },
+   "status": 200,
+   "corpo": {
+    "data": [
+     {
+      "event_time": "2026-12-09T03:12:30+0000",
+      "event_type": "ad_account_billing_charge",
+      "translated_event_type": "Conta cobrada",
+      "actor_id": "0",
+      "actor_name": "actor 21",
+      "application_id": "0",
+      "object_id": "978143509468737",
+      "object_name": "object 22",
+      "object_type": "ACCOUNT",
+      "extra_data": "{\"currency\": \"BRL\", \"new_value\": 178406, \"transaction_id\": \"987312362939383-965714457906028\", \"action\": 67, \"type\": \"payment_amount\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:42:07+0000",
+      "event_type": "first_delivery_event",
+      "translated_event_type": "Anúncio exibido",
+      "actor_id": "0",
+      "actor_name": "actor 21",
+      "application_id": "0",
+      "object_id": "991873251943196",
+      "object_name": "name 1",
+      "object_type": "ADGROUP",
+      "extra_data": "{\"campaign_id\": 910234727477272, \"old_value\": null, \"new_value\": \"new_value 23\", \"type\": \"delivery_event\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:31:15+0000",
+      "event_type": "update_ad_run_status",
+      "translated_event_type": "Status do anúncio atualizado",
+      "actor_id": "0",
+      "actor_name": "actor 21",
+      "application_id": "0",
+      "object_id": "991873251943196",
+      "object_name": "name 1",
+      "object_type": "ADGROUP",
+      "extra_data": "{\"old_value\": \"old_value 24\", \"new_value\": \"new_value 25\", \"campaign_id\": 910234727477272, \"run_status\": {\"old_value\": 9, \"new_value\": 1}, \"type\": \"run_status\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:28:29+0000",
+      "event_type": "update_campaign_name",
+      "translated_event_type": "Nome da conta atualizado",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "962183126710489",
+      "application_name": "Power Editor",
+      "object_id": "995689002808894",
+      "object_name": "name 11",
+      "object_type": "CAMPAIGN_GROUP",
+      "extra_data": "{\"old_value\": \"name 1\", \"new_value\": \"name 11\", \"type\": \"name\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:28:13+0000",
+      "event_type": "update_ad_run_status",
+      "translated_event_type": "Status do anúncio atualizado",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "910099067326372",
+      "application_name": "Boosted Instagram Media Mobile",
+      "object_id": "991873251943196",
+      "object_name": "name 1",
+      "object_type": "ADGROUP",
+      "extra_data": "{\"old_value\": \"old_value 27\", \"new_value\": \"old_value 24\", \"campaign_id\": 910234727477272, \"run_status\": {\"old_value\": 17, \"new_value\": 9}, \"type\": \"run_status\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:28:06+0000",
+      "event_type": "update_ad_set_name",
+      "translated_event_type": "Nome do conjunto de anúncios atualizado",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "962183126710489",
+      "application_name": "Power Editor",
+      "object_id": "910234727477272",
+      "object_name": "name 14",
+      "object_type": "CAMPAIGN",
+      "extra_data": "{\"old_value\": \"name 1\", \"new_value\": \"name 14\", \"type\": \"name\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:27:48+0000",
+      "event_type": "update_ad_set_run_status",
+      "translated_event_type": "Status do conjunto de anúncios atualizado",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "910099067326372",
+      "application_name": "Boosted Instagram Media Mobile",
+      "object_id": "910234727477272",
+      "object_name": "name 14",
+      "object_type": "CAMPAIGN",
+      "extra_data": "{\"old_value\": \"old_value 27\", \"new_value\": \"new_value 25\", \"run_status\": {\"old_value\": 17, \"new_value\": 1}, \"type\": \"run_status\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:27:32+0000",
+      "event_type": "create_ad",
+      "translated_event_type": "Anúncio criado",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "910099067326372",
+      "application_name": "Boosted Instagram Media Mobile",
+      "object_id": "991873251943196",
+      "object_name": "name 1",
+      "object_type": "ADGROUP",
+      "extra_data": "{\"campaign_id\": {\"mutation_input\": 910234727477272, \"new\": 910234727477272}}"
+     },
+     {
+      "event_time": "2026-12-08T23:27:30+0000",
+      "event_type": "update_ad_set_target_spec",
+      "translated_event_type": "Direcionamento do conjunto de anúncios atualizado",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "910099067326372",
+      "application_name": "Boosted Instagram Media Mobile",
+      "object_id": "910234727477272",
+      "object_name": "name 14",
+      "object_type": "CAMPAIGN",
+      "extra_data": "{\"old_value\": [], \"new_value\": [{\"content\": \"Localiza\\u00e7\\u00e3o:\", \"children\": [\"Texto de exemplo 6\"]}, {\"content\": \"Idade:\", \"children\": [\"Texto de exemplo 0\"]}, {\"content\": \"G\\u00eanero:\", \"children\": [\"Texto de exemplo 1\"]}, {\"content\": \"Posicionamentos:\", \"children\": [\"Texto de exemplo 4\"]}, {\"content\": \"P\\u00fablico Advantage+:\", \"children\": [\"Texto de exemplo 3\"]}], \"type\": \"targets_spec\"}"
+     },
+     {
+      "event_time": "2026-12-08T23:27:30+0000",
+      "event_type": "update_ad_set_optimization_goal",
+      "translated_event_type": "Meta de desempenho do conjunto de anúncios atualizada",
+      "actor_id": "914878637237614",
+      "actor_name": "actor 26",
+      "application_id": "910099067326372",
+      "application_name": "Boosted Instagram Media Mobile",
+      "object_id": "910234727477272",
+      "object_name": "name 14",
+      "object_type": "CAMPAIGN",
+      "extra_data": "{\"new_value\": \"new_value 28\", \"old_value\": null, \"type\": \"optimization_goal\"}"
+     }
+    ]
+   }
+  }
+ ]
+}
